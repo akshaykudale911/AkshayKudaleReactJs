@@ -40,6 +40,11 @@
     padding: 2rem;
     text-align: center;
     transition: var(--transition);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: fit-content;
+    justify-self: center;
 }
 
 .about_card:hover{
@@ -56,11 +61,18 @@
 
 .about_card h5 {
     font-size: 0.95rem;
+    margin-bottom: 1rem;
 }
 
 .about_card small {
     font-size: 0.7rem;
     color: var(--color-light);
+    margin-bottom: 0.5rem;
+    display: block;
+}
+
+.about_card small:last-of-type {
+    margin-bottom: 0;
 }
 
 .about_content p {

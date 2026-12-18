@@ -23,27 +23,29 @@ const about = () => {
             <article className="about_card">
               <FaAward className='about_icon' />
               <h5>Experience</h5>
-              <small>3.9 years working Experience</small>
+              <small>5+ years working Experience</small>
             </article>
 
             <article className="about_card">
               <FiUsers className='about_icon' />
               <h5>Worked At</h5>
-              <small>Square Vision Technologies</small><br/><br/>
-              <small>Wipro Technologies</small><br/><br/>
+              <small>Wipro Technologies</small><br/>
               <small>Cloudesign Technology Solutions</small><br/>
+              <small>Cognizant</small><br/>
+              <small>Infobeans</small>
             </article>
 
             <article className="about_card">
               <VscFolderLibrary className='about_icon' />
               <h5>Projects</h5>
-              <small>CalSmart Manager</small><br/><br/>
-              <small>GPAT</small><br/><br/><br/>
+              <small>GPAT</small><br/>
               <small>StickSecure</small><br/>
+              <small>EOL</small><br/>
+              <small>DCT Suite</small>
             </article>
           </div>
           <p>
-          <strong>3 Years 11 Months</strong> of experience in implementing <strong>C# .Net technologies.</strong>
+          <strong>5 Years 2 Months</strong> of experience in implementing <strong>C# .Net technologies.</strong>
           Worked with <strong>SQL Server 2022.</strong>
           Having good knowledge and experience in <strong>Asp.net Core, Asp.net MVC, Entity
 Framework, NET Framework 4.0.</strong>
